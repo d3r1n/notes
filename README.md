@@ -31,8 +31,6 @@ notes/
 
 ## Tooling
 
-- Editor: Zed with vim motions and marksman & Zen notes (Drafting and coding)
-- GUI: Zen Notes
 - Linting: Markdown file linting done by [markdownlint-cli](https://github.com/igorshubovych/markdownlint-cli)
 - Version Control: Git & GitHub (Backup and automation)
 - Organization: Flat-folders, filename prefixes, Tags, and Wikilinks
